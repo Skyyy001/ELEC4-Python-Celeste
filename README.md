@@ -2,7 +2,7 @@
 
 **Student:** Antonio Caracas Celeste  
 **Section:** IV-BSIT-A  
-**Course:** ELEC 4 - Python Programming
+**Course:** ELEC 4 - Elective 4
 
 ## Set 1 Activities
 

@@ -146,6 +146,7 @@ set1/p4/sample.txt when running from the repository root.
 | --- | --- | --- |
 | P5 | Student Information File System | [View Activity](set2/p5/) |
 | P6 | Recursion Toolkit | [View Activity](set2/p6/) |
+| P7 | Student Management System with Classes | [View Activity](set2/p7/) |
 
 ## P5 - Student Information File System
 
@@ -224,3 +225,51 @@ Fibonacci indexing starts at F(0) = 0 and F(1) = 1.
 ![Sum of Numbers](set2/p6/screenshots/P6_04_Sum_Numbers.png)
 
 ![Recursive Search](set2/p6/screenshots/P6_05_Search_Found.png)
+
+## P7 - Student Management System with Classes
+
+A Python program demonstrating object-oriented programming
+through a simple school management system.
+
+### Features
+
+- Student information management
+- Subject information management
+- Section-based student organization
+- Private grade attribute
+- Getter and setter methods
+- Grade validation
+- Student information updates
+- Display of multiple student objects
+
+### Concepts Applied
+
+- Object-oriented programming
+- Classes and objects
+- Constructors and instance attributes
+- Methods
+- Encapsulation
+- Private attributes
+- Object composition
+
+### Classes Used
+
+| Class | Description |
+| --- | --- |
+| Student | Manages student information and grades |
+| Subject | Stores subject information |
+| Section | Organizes and displays student objects |
+
+### How to Run
+
+    python set2/p7/p7_classes.py
+
+### Program Output
+
+![Original Records](set2/p7/screenshots/P7_02_Original_Records.png)
+
+![Invalid Grade Validation](set2/p7/screenshots/P7_03_Invalid_Grade.png)
+
+![Student Update](set2/p7/screenshots/P7_04_Update_Student.png)
+
+![Updated Records](set2/p7/screenshots/P7_05_Updated_Records.png)

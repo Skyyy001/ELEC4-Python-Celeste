@@ -138,3 +138,184 @@ set1/p4/sample.txt when running from the repository root.
 **Successful Division:**
 
 ![Successful Division](set1/p4/screenshots/P4_06_Successful_Division.png)
+
+
+## Set 2 Activities
+
+| Activity | Description | Folder |
+| --- | --- | --- |
+| P5 | Student Information File System | [View Activity](set2/p5/) |
+| P6 | Recursion Toolkit | [View Activity](set2/p6/) |
+| P7 | Student Management System with Classes | [View Activity](set2/p7/) |
+| P8 | Inheritance and Polymorphism | [View Activity](set2/p8/) |
+
+## P5 - Student Information File System
+
+A menu-driven Python program that manages student records
+using text file input and output.
+
+### Features
+
+- Add student records
+- Display all student records
+- Search students by ID
+- Update student information
+- Prevent duplicate student IDs
+- Validate general average input
+- Automatically load saved records
+- Permanently save records in students.txt
+
+### Concepts Applied
+
+- File reading, writing, and appending
+- Exception handling
+- Functions and lists
+- Input validation
+- with open() statements
+
+### How to Run
+
+Run the following command from the repository root:
+
+    python set2/p5/p5_file_system.py
+
+### Program Output
+
+![Saved Student Records](set2/p5/screenshots/P5_01_Records_Saved.png)
+
+![Reopened Student Records](set2/p5/screenshots/P5_03_Reopened_Records.png)
+
+![Update Student Information](set2/p5/screenshots/P5_05_Update_Student.png)
+
+## P6 - Recursion Toolkit
+
+A menu-driven Python program demonstrating recursive
+functions, base cases, and recursive calls.
+
+### Features
+
+- Recursive factorial calculation
+- Recursive Fibonacci calculation and sequence generation
+- Recursive summation of numbers
+- Recursive searching in a list
+- Interactive menu
+- Input validation and recursion limits
+
+### Concepts Applied
+
+- Recursion
+- Base cases
+- Recursive calls
+- Functions and return values
+- Lists
+- Exception handling
+
+The four recursive functions do not use loops internally.
+Fibonacci indexing starts at F(0) = 0 and F(1) = 1.
+
+### How to Run
+
+    python set2/p6/p6_recursion.py
+
+### Program Output
+
+![Factorial](set2/p6/screenshots/P6_02_Factorial.png)
+
+![Fibonacci](set2/p6/screenshots/P6_03_Fibonacci.png)
+
+![Sum of Numbers](set2/p6/screenshots/P6_04_Sum_Numbers.png)
+
+![Recursive Search](set2/p6/screenshots/P6_05_Search_Found.png)
+
+## P7 - Student Management System with Classes
+
+A Python program demonstrating object-oriented programming
+through a simple school management system.
+
+### Features
+
+- Student information management
+- Subject information management
+- Section-based student organization
+- Private grade attribute
+- Getter and setter methods
+- Grade validation
+- Student information updates
+- Display of multiple student objects
+
+### Concepts Applied
+
+- Object-oriented programming
+- Classes and objects
+- Constructors and instance attributes
+- Methods
+- Encapsulation
+- Private attributes
+- Object composition
+
+### Classes Used
+
+| Class | Description |
+| --- | --- |
+| Student | Manages student information and grades |
+| Subject | Stores subject information |
+| Section | Organizes and displays student objects |
+
+### How to Run
+
+    python set2/p7/p7_classes.py
+
+### Program Output
+
+![Original Records](set2/p7/screenshots/P7_02_Original_Records.png)
+
+![Invalid Grade Validation](set2/p7/screenshots/P7_03_Invalid_Grade.png)
+
+![Student Update](set2/p7/screenshots/P7_04_Update_Student.png)
+
+![Updated Records](set2/p7/screenshots/P7_05_Updated_Records.png)
+
+## P8 - Inheritance and Polymorphism
+
+A Python program demonstrating inheritance, method overriding,
+and polymorphism using a simple school-based class hierarchy.
+
+### Features
+
+- Parent class with common attributes
+- Student and Teacher child classes
+- Parent initialization using super()
+- Method overriding
+- Inheritance verification
+- Polymorphism using a list of different objects
+
+### Concepts Applied
+
+- Object-oriented programming
+- Parent and child classes
+- Inheritance
+- Polymorphism
+- Method overriding
+- super() function
+
+### Classes Used
+
+| Class | Description |
+| --- | --- |
+| Person | Parent class containing name and age |
+| Student | Child class containing student ID and section |
+| Teacher | Child class containing employee ID and subject |
+
+### How to Run
+
+    python set2/p8/p8_inheritance.py
+
+### Program Output
+
+![Inheritance Testing](set2/p8/screenshots/P8_01_Inheritance_Testing.png)
+
+![Inheritance Verification](set2/p8/screenshots/P8_02_Inheritance_Verification.png)
+
+![Polymorphism Demonstration](set2/p8/screenshots/P8_03_Polymorphism_Demonstration.png)
+
+![Code Explanation](set2/p8/screenshots/P8_04_Code_Explanation.png)

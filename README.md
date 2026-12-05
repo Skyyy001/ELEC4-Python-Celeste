@@ -145,6 +145,7 @@ set1/p4/sample.txt when running from the repository root.
 | Activity | Description | Folder |
 | --- | --- | --- |
 | P5 | Student Information File System | [View Activity](set2/p5/) |
+| P6 | Recursion Toolkit | [View Activity](set2/p6/) |
 
 ## P5 - Student Information File System
 
@@ -183,3 +184,43 @@ Run the following command from the repository root:
 ![Reopened Student Records](set2/p5/screenshots/P5_03_Reopened_Records.png)
 
 ![Update Student Information](set2/p5/screenshots/P5_05_Update_Student.png)
+
+## P6 - Recursion Toolkit
+
+A menu-driven Python program demonstrating recursive
+functions, base cases, and recursive calls.
+
+### Features
+
+- Recursive factorial calculation
+- Recursive Fibonacci calculation and sequence generation
+- Recursive summation of numbers
+- Recursive searching in a list
+- Interactive menu
+- Input validation and recursion limits
+
+### Concepts Applied
+
+- Recursion
+- Base cases
+- Recursive calls
+- Functions and return values
+- Lists
+- Exception handling
+
+The four recursive functions do not use loops internally.
+Fibonacci indexing starts at F(0) = 0 and F(1) = 1.
+
+### How to Run
+
+    python set2/p6/p6_recursion.py
+
+### Program Output
+
+![Factorial](set2/p6/screenshots/P6_02_Factorial.png)
+
+![Fibonacci](set2/p6/screenshots/P6_03_Fibonacci.png)
+
+![Sum of Numbers](set2/p6/screenshots/P6_04_Sum_Numbers.png)
+
+![Recursive Search](set2/p6/screenshots/P6_05_Search_Found.png)

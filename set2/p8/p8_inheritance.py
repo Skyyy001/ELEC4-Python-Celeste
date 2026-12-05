@@ -48,34 +48,56 @@ class Teacher(Person):
         print(f"Subject: {self.subject}")
 
 
-# Initial testing of inheritance and method overriding.
-if __name__ == "__main__":
-
+# Demonstrate inheritance and polymorphism.
+def main():
     print("====================================")
     print("    INHERITANCE AND POLYMORPHISM")
     print("====================================")
     print("Student: Antonio Caracas Celeste")
     print("Section: IV-BSIT-A")
 
+    # Create objects from different classes.
     person = Person("Sophia Romano", 25)
 
-    student = Student(
+    student1 = Student(
         "Julian Sterling", 21, "2026-001", "IV-BSIT-D"
+    )
+
+    student2 = Student(
+        "Dominic Moretti", 22, "2026-002", "IV-BSIT-D"
     )
 
     teacher = Teacher(
         "Damian Cross", 35, "EMP-001", "Python Programming"
     )
 
-    print("\n===== PARENT CLASS =====")
-    person.introduce()
-
-    print("\n===== STUDENT CLASS =====")
-    student.introduce()
-
-    print("\n===== TEACHER CLASS =====")
-    teacher.introduce()
-
+    # Verify inheritance.
     print("\n===== INHERITANCE VERIFICATION =====")
-    print("Student inherits Person:", isinstance(student, Person))
+    print("Student inherits Person:", isinstance(student1, Person))
     print("Teacher inherits Person:", isinstance(teacher, Person))
+
+    # Store different objects in one list.
+    people = [person, student1, student2, teacher]
+
+    # Demonstrate polymorphism using the same method.
+    print("\n===== POLYMORPHISM DEMONSTRATION =====")
+
+    for individual in people:
+        print("------------------------------")
+        print("Object Type:", type(individual).__name__)
+        individual.introduce()
+
+    print("------------------------------")
+    print("Total Objects:", len(people))
+    print("Demonstration completed successfully!")
+
+
+if __name__ == "__main__":
+    main()
+
+
+# Inheritance is demonstrated by the Student and Teacher classes, which inherit the common attributes 
+# from the Person class, while both child classes use super().__init__() to initialize the inherited 
+# name and age attributes. Method overriding allows each child class to provide its own implementation 
+# of the introduce() method. Polymorphism is demonstrated by calling introduce() on different objects 
+# in the same list and producing different outputs.

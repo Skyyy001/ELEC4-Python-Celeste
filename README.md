@@ -147,6 +147,7 @@ set1/p4/sample.txt when running from the repository root.
 | P5 | Student Information File System | [View Activity](set2/p5/) |
 | P6 | Recursion Toolkit | [View Activity](set2/p6/) |
 | P7 | Student Management System with Classes | [View Activity](set2/p7/) |
+| P8 | Inheritance and Polymorphism | [View Activity](set2/p8/) |
 
 ## P5 - Student Information File System
 
@@ -273,3 +274,48 @@ through a simple school management system.
 ![Student Update](set2/p7/screenshots/P7_04_Update_Student.png)
 
 ![Updated Records](set2/p7/screenshots/P7_05_Updated_Records.png)
+
+## P8 - Inheritance and Polymorphism
+
+A Python program demonstrating inheritance, method overriding,
+and polymorphism using a simple school-based class hierarchy.
+
+### Features
+
+- Parent class with common attributes
+- Student and Teacher child classes
+- Parent initialization using super()
+- Method overriding
+- Inheritance verification
+- Polymorphism using a list of different objects
+
+### Concepts Applied
+
+- Object-oriented programming
+- Parent and child classes
+- Inheritance
+- Polymorphism
+- Method overriding
+- super() function
+
+### Classes Used
+
+| Class | Description |
+| --- | --- |
+| Person | Parent class containing name and age |
+| Student | Child class containing student ID and section |
+| Teacher | Child class containing employee ID and subject |
+
+### How to Run
+
+    python set2/p8/p8_inheritance.py
+
+### Program Output
+
+![Inheritance Testing](set2/p8/screenshots/P8_01_Inheritance_Testing.png)
+
+![Inheritance Verification](set2/p8/screenshots/P8_02_Inheritance_Verification.png)
+
+![Polymorphism Demonstration](set2/p8/screenshots/P8_03_Polymorphism_Demonstration.png)
+
+![Code Explanation](set2/p8/screenshots/P8_04_Code_Explanation.png)

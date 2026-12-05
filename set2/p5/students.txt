@@ -1,5 +1,5 @@
-2026-001|Julian Sterling|IV-BSIT-D|93.00
-2026-002|Dominic Moretti|IV-BSIT-D|88.00
+2026-001|Julian Sterling|IV-BSIT-D|95.00
+2026-002|Dominic Moretti|IV-BSIT-D|89.00
 2026-003|Ethan Vance|IV-BSIT-D|90.00
 2026-004|Alexander Blackwood|IV-BSIT-D|85.00
 2026-005|Serena Sinclair|IV-BSIT-D|91.00

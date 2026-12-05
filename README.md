@@ -138,3 +138,48 @@ set1/p4/sample.txt when running from the repository root.
 **Successful Division:**
 
 ![Successful Division](set1/p4/screenshots/P4_06_Successful_Division.png)
+
+
+## Set 2 Activities
+
+| Activity | Description | Folder |
+| --- | --- | --- |
+| P5 | Student Information File System | [View Activity](set2/p5/) |
+
+## P5 - Student Information File System
+
+A menu-driven Python program that manages student records
+using text file input and output.
+
+### Features
+
+- Add student records
+- Display all student records
+- Search students by ID
+- Update student information
+- Prevent duplicate student IDs
+- Validate general average input
+- Automatically load saved records
+- Permanently save records in students.txt
+
+### Concepts Applied
+
+- File reading, writing, and appending
+- Exception handling
+- Functions and lists
+- Input validation
+- with open() statements
+
+### How to Run
+
+Run the following command from the repository root:
+
+    python set2/p5/p5_file_system.py
+
+### Program Output
+
+![Saved Student Records](set2/p5/screenshots/P5_01_Records_Saved.png)
+
+![Reopened Student Records](set2/p5/screenshots/P5_03_Reopened_Records.png)
+
+![Update Student Information](set2/p5/screenshots/P5_05_Update_Student.png)
